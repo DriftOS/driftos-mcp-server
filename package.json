@@ -20,7 +20,7 @@
   "author": "Scott Waddell",
   "license": "MIT",
   "dependencies": {
-    "@driftos/client": "file:../drift-sdk",
+    "@driftos/client": "^0.1.0",
     "@modelcontextprotocol/sdk": "^1.0.0",
     "express": "^4.18.2",
     "zod": "^3.22.4"
